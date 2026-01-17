@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        
+        <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+        <!-- <input type="text" placeholder="calculator"> -->
+
+
+        <div class="maindiv">
+
+                <div class="screen" id="screen">0</div>
+                <div class="button">
+                        <div class="buttonmain">
+                                <button onClick="clearScreen()">AC</button>
+                                <button onClick="del()"> del </button>
+                                <button onClick="percentage()"> % </button>
+                                <button class="colorchange" onClick="press('+')"> + </button>
+                        </div>
+
+                        <div class="buttonmain">
+                                <button onClick="press('1')"> 1 </button>
+                                <button onClick="press('2')"> 2 </button>
+                                <button onClick="press('3')"> 3 </button>
+                                <button class="colorchange" onClick="press('-')"> - </button>
+                        </div>
+
+
+
+
+                        <div class="buttonmain">
+                                <button onClick="press('4')"> 4 </button>
+                                <button onClick="press('5')"> 5 </button>
+                                <button onClick="press('6')"> 6 </button>
+                                <button class="colorchange" onClick="press('*')"> * </button>
+                        </div>
+
+
+
+
+
+                        <div class="buttonmain">
+                                <button onClick="press('7')"> 7 </button>
+                                <button onClick="press('8')"> 8 </button>
+                                <button onClick="press('9')"> 9 </button>
+                                <button class="colorchange" onClick="press('/')"> / </button>
+                        </div>
+
+
+                        <div class="buttonmain">
+                                <button class="border" onClick="press('0')"> 0 </button>
+                                <button onClick="press('.')"> . </button>
+                                <button class="longbutton" onClick="calculate()"> = </button>
+                        </div>
+
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+        </div>
+
+<script src="./app.js"></script>
+</body>
+
+</html>
